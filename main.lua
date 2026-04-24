@@ -100,23 +100,6 @@ function CheckCollision(player_x, player_y, player_w, player_h, ball_x, ball_y, 
 	if ball_x + ball_r >= WIN_WIDTH or ball_x - ball_r <= 0 then
 		return "vertical"
 	end
+
 	return false
-	--[[
-	if
-		(
-			player_x < ball_x + ball_r
-			and ball_x < player_x + player_w
-			and player_y < ball_y + ball_r
-			and ball_y < player_y + player_h
-		)
-		or ball_y + ball_r <= 0
-		or ball_x + ball_r >= WIN_WIDTH
-		or ball_x + ball_r <= 0
-		or ball_y + ball_r >= WIN_HEIGHT
-	then
-		return true
-	else
-		return false
-	end
-]]
 end
