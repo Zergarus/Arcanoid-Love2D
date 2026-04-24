@@ -9,7 +9,7 @@ local player = {}
 player.x = 300
 player.y = 500
 player.w = 150
-player.h = 90
+player.h = 30
 player.vx = 200
 
 local WIN_WIDTH = 1024
